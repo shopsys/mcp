@@ -28,10 +28,10 @@
         "php": "^8.5",
         "ext-pg_query": "*",
         "jms/translation-bundle": "^2.2.1",
-        "shopsys/administration": "21.0.x-dev",
-        "shopsys/framework": "21.0.x-dev",
-        "shopsys/mcp-attributes": "21.0.x-dev",
-        "shopsys/migrations": "21.0.x-dev",
+        "shopsys/administration": "dev-TL/ssp-4543-invalid-uuid-validation-error as 21.0.x-dev",
+        "shopsys/framework": "dev-TL/ssp-4543-invalid-uuid-validation-error as 21.0.x-dev",
+        "shopsys/mcp-attributes": "dev-TL/ssp-4543-invalid-uuid-validation-error as 21.0.x-dev",
+        "shopsys/migrations": "dev-TL/ssp-4543-invalid-uuid-validation-error as 21.0.x-dev",
         "symfony/clock": "^7.4",
         "symfony/config": "^7.4",
         "symfony/dependency-injection": "^7.4",
@@ -50,7 +50,7 @@
         "phpstan/phpstan-phpunit": "^2.0.6",
         "phpstan/phpstan-symfony": "^2.0.6",
         "phpunit/phpunit": "^12.5",
-        "shopsys/coding-standards": "21.0.x-dev"
+        "shopsys/coding-standards": "dev-TL/ssp-4543-invalid-uuid-validation-error as 21.0.x-dev"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
